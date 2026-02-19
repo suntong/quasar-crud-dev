@@ -1,1 +1,1 @@
-export const ENTRYPOINT = "https://demo.api-platform.com/docs.jsonopenapi";
+export const ENTRYPOINT = (import.meta.env.VITE_API_ENTRYPOINT || "https://demo.api-platform.com").replace(/\/$/, "") + "/";

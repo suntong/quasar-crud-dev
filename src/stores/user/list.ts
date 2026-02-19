@@ -30,7 +30,7 @@ export const useUserListStore = defineStore("userList", {
       this.toggleLoading();
 
       try {
-        const path = page ? `users?page=${page}` : "users";
+        const path = page ? `admin/users?page=${page}` : "admin/users";
         const response = await api(path, { params });
         const data: PagedCollection<User> = await response.json();
         const hubUrl = extractHubURL(response);

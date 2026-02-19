@@ -26,7 +26,7 @@ export const useUserCreateStore = defineStore("userCreate", {
       this.toggleLoading();
 
       try {
-        const response = await api("users", {
+        const response = await api("admin/users", {
           method: "POST",
           body: JSON.stringify(payload),
         });

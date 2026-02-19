@@ -26,7 +26,7 @@ export const useReviewCreateStore = defineStore("reviewCreate", {
       this.toggleLoading();
 
       try {
-        const response = await api("reviews", {
+        const response = await api("admin/reviews", {
           method: "POST",
           body: JSON.stringify(payload),
         });
