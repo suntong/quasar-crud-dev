@@ -16,9 +16,13 @@
           <q-item-section avatar><q-icon name="menu_book" /></q-item-section>
           <q-item-section>Books</q-item-section>
         </q-item>
-        <q-item clickable v-ripple :to="{ name: 'AuthorList' }">
-          <q-item-section avatar><q-icon name="person" /></q-item-section>
-          <q-item-section>Authors</q-item-section>
+        <q-item clickable v-ripple :to="{ name: 'ReviewList' }">
+          <q-item-section avatar><q-icon name="rate_review" /></q-item-section>
+          <q-item-section>Reviews</q-item-section>
+        </q-item>
+        <q-item clickable v-ripple :to="{ name: 'UserList' }">
+          <q-item-section avatar><q-icon name="people" /></q-item-section>
+          <q-item-section>Users</q-item-section>
         </q-item>
 
         <q-item-label header> Essential Links </q-item-label>
