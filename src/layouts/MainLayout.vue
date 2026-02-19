@@ -4,7 +4,7 @@
       <q-toolbar>
         <q-btn flat dense round icon="menu" aria-label="Menu" @click="toggleLeftDrawer" />
 
-        <q-toolbar-title> Quasar App </q-toolbar-title>
+        <q-toolbar-title> Bookstore </q-toolbar-title>
 
         <div>Quasar v{{ $q.version }}</div>
       </q-toolbar>
@@ -12,6 +12,15 @@
 
     <q-drawer v-model="leftDrawerOpen" show-if-above bordered>
       <q-list>
+        <q-item clickable v-ripple :to="{ name: 'BookList' }">
+          <q-item-section avatar><q-icon name="menu_book" /></q-item-section>
+          <q-item-section>Books</q-item-section>
+        </q-item>
+        <q-item clickable v-ripple :to="{ name: 'AuthorList' }">
+          <q-item-section avatar><q-icon name="person" /></q-item-section>
+          <q-item-section>Authors</q-item-section>
+        </q-item>
+
         <q-item-label header> Essential Links </q-item-label>
 
         <EssentialLink v-for="link in linksList" :key="link.title" v-bind="link" />
