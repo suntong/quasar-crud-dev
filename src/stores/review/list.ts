@@ -30,7 +30,7 @@ export const useReviewListStore = defineStore("reviewList", {
       this.toggleLoading();
 
       try {
-        const path = page ? `reviews?page=${page}` : "reviews";
+        const path = page ? `admin/reviews?page=${page}` : "admin/reviews";
         const response = await api(path, { params });
         const data: PagedCollection<Review> = await response.json();
         const hubUrl = extractHubURL(response);
